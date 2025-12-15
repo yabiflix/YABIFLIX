@@ -1,0 +1,98 @@
+**Project Name:** Yabiflix – Modern Ecommerce Platform for Modest Fashion
+
+**Objective:**
+Create a clean, elegant, and user-friendly ecommerce website for **Yabiflix**, specializing in modest and Islamic fashion. The website should reflect a modern yet modest fashion brand, offering a wide range of stylish clothing for diverse customers. The site will cater to both younger and mature audiences looking for contemporary yet modest attire.
+
+**Brand Collection:**
+The website will feature multiple collections under the **Yabiflix** brand, including:
+
+1. **Modest Elegance Collection**
+2. **Al-Haya Fashion**
+3. **Modesty Couture**
+4. **Arabian Threads**
+5. **Islamic Attire Hub**
+
+**Website Features Required:**
+
+1. **Homepage Design:**
+
+   * A contemporary homepage design with soft gradients and modern typography.
+   * Hero banner with featured collections (like "New Arrivals", "Best Sellers", etc.).
+   * Quick links to different categories: Dresses, Abayas, Hijabs, Evening Wear, Accessories.
+   * Highlight top-selling products with high-quality images and prices.
+   * Testimonials section featuring customer reviews for building trust.
+
+2. **Product Pages:**
+
+   * High-resolution images of products with the ability to zoom in.
+   * Filters for size, color, and price range.
+   * Detailed descriptions with material information, available sizes, and care instructions.
+   * An “Add to Cart” button with quantity selector and an “Add to Wishlist” option.
+   * Social sharing buttons for product pages.
+
+3. **Checkout Process:**
+
+   * Easy-to-navigate checkout with options for multiple payment methods (Credit/Debit Cards, PayPal, etc.).
+   * Guest checkout option for quick purchases.
+   * Clear breakdown of product costs, taxes, and shipping fees.
+   * Option for users to enter discount or promo codes.
+
+4. **User Accounts & Profiles:**
+
+   * Users can create an account for easy order tracking, wishlists, and saved preferences.
+   * "Order History" and "Track My Order" functionality.
+   * Option for customers to receive order status notifications and updates.
+
+5. **Responsive Design:**
+
+   * Mobile-first design ensuring that the website looks perfect on all devices.
+   * Easy-to-use menus, smooth scrolling, and fast loading times.
+
+6. **SEO and Marketing Tools:**
+
+   * SEO optimization with proper meta tags for better search engine visibility.
+   * Integration with email marketing platforms like Mailchimp for promotions and newsletters.
+   * Social media integration for Instagram, Facebook, Pinterest, etc.
+
+7. **Blog & Fashion Inspiration:**
+
+   * A blog section for fashion tips, modest dressing inspiration, styling ideas, and news about the latest trends in Islamic fashion.
+   * Integration of blog with product pages for easy navigation from posts to products.
+
+8. **Security & Performance:**
+
+   * SSL certificates to ensure secure transactions.
+   * Fast loading times, image compression, and optimized website performance.
+   * Compliance with privacy laws and data protection (GDPR, etc.).
+
+9. **Customer Service:**
+
+   * Contact page with a form, phone number, email, and live chat options.
+   * FAQ section for common queries about shipping, returns, and sizing.
+   * A comprehensive return and exchange policy page.
+
+**Design Aesthetic for Yabiflix:**
+
+* **Color Scheme:** A combination of contemporary pastel tones (like light pink, teal, and gold) to create an elegant and warm feel. The website should feel modern and fresh while staying true to the modesty theme.
+* **Fonts:** Elegant serif fonts for titles (to create a premium feel) and a clean sans-serif font for body text (for readability).
+* **Layout:** Simple and intuitive layout with a mix of lifestyle shots (models in real-life settings) and clean product images.
+
+**Additional Notes:**
+
+* The site should have the flexibility to feature new collections and seasonal trends in the fashion industry.
+* The aesthetic should convey both luxury and accessibility—fashion that is stylish, comfortable, and affordable.
+* Build trust through customer reviews, detailed sizing guides, and easy navigation.
+* Make sure the branding for **Yabiflix** feels modern and chic while maintaining the modest fashion values.
+
+---
+
+### **Prompt Example for DeepSeek:**
+
+"Create a modern and elegant ecommerce website for **Yabiflix**, specializing in modest and Islamic fashion. The website should reflect a contemporary, luxury vibe with categories such as dresses, abayas, hijabs, accessories, and more. Implement easy navigation, high-quality images, and detailed product pages with size guides. The checkout system should be smooth, with multiple payment options. The design should feature soft pastel colors, with a focus on elegant yet minimalistic design. The website must be mobile-responsive, SEO-optimized, and include integration with social media. Add a blog section for fashion tips and inspiration, and ensure the website is secure and fast-loading."
+
+---
+
+**Additional Branding Thoughts for Yabiflix:**
+
+* Since "Yabi" sounds catchy and modern, the branding can mix elegance with trendy, youthful elements. It’s a name that could appeal to both younger generations and those looking for chic yet modest attire.
+* Think about creating an engaging social media presence for **Yabiflix** where users can connect with the brand, see the latest collections, and share their own modest fashion looks.
